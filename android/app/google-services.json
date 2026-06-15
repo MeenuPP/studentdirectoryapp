@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "32255170478",
+    "project_id": "studentloginbackend-b4161",
+    "storage_bucket": "studentloginbackend-b4161.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:32255170478:android:843687b9f58be9f26e9a3f",
+        "android_client_info": {
+          "package_name": "com.example.studentdirectoryapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVDxglVRRxGD_nZv4kudBy9fYHMM2UI2E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
