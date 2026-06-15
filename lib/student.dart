@@ -144,6 +144,9 @@ class _StudentState extends State<Student> {
                       ),
                       onPressed: () {
                         AddStudent(name.text, rollc.text, courc.text, context);
+                        name.clear();
+                        rollc.clear();
+                        courc.clear();
                       },
                       child: Text("Add"),
                     ),
